@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Valorant</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap"
+            rel="stylesheet">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="shortcut icon" href="img/favicon.webp">
+    </head>
+
+    <body>
+        <header>
+            <h1> Agents</h1>
+        </header>
+        <main>
+            <!-- Barre de navigation -->
+            <nav>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="agents.html">Agents</a></li>
+                    <li><a href="armes.html">Armes</a></li>
+                    <li><a href="cartes.html">Cartes</a></li>
+                    <li><a href="inscription.html">Inscription</a></li>
+                    <li><a href="communaute.html">Communauté</a></li>
+                    <li>
+                        <div class="imgButton">
+                            <a id="boutonDeco" href="deconnexion.html">
+                                <img src="img/deco.png" alt="deco">
+                            </a>
+                        </div>
+                        
+                    </li>
+                </ul>
+            </nav>
+            <noscript>
+                <p>Veuillez activer JavaScript pour intéragir avec cette page.</p>
+            </noscript>
+
+            <section class="conteneurBoitesAgents">
+                <div class="boiteAgents">
+                    <h3>Duellistes</h3>
+                    <div class="listeAgents"
+                        data-competences="
+                    A - ÉCLAIR RELAIS : Lancez <em>INSTANTANÉMENT</em> un éclair d'énergie qui rebondit une fois. Chaque fois qu'il rencontre une surface, l'éclair électrifie le sol en dessous avec un coup de jus.|
+                    E - VITESSE SUPÉRIEURE : Chargez <em>INSTANTANÉMENT</em> le pouvoir de Neon pour décupler sa vitesse. À la fin du chargement, utilisez <em>TIR SECONDAIRE</em> pour déclencher une glissade électrique. Vous regagnez une charge de glissade toutes les deux éliminations.|
+                    C - VOIE RAPIDE : <em>TIREZ</em> deux lignes d'énergie dans le sol devant vous qui parcourent une courte distance ou jusqu'à frapper une surface. Elles s'élèvent alors en murs d'électricité statique qui bloquent la vision et infligent des dégâts aux ennemis qui les traversent.|
+                    X - ULTRA-VITESSE : Libérez toute la puissance et la vitesse de Neon pendant un court instant. <em>TIREZ</em> pour canaliser son pouvoir en un rayon électrique mortel à grande précision. Chaque élimination réinitialise sa durée.">
+                        <div class="imgAgents">
+                            <img src="img/neonTete.png" alt="Neon">
+                        </div>
+                        <div class="contenuAgents">
+                            <h4>Neon</h4>
+                            <p>Agent philippin</p>
+                        </div>
+
+                    </div>
+                    <div class="listeAgents"
+                        data-competences="
+                A - COURANT ASCENDANT : Vous vous propulsez <em>INSTANTANÉMENT</em> dans les airs.|
+                E - VENT ARRIÈRE : <em>ACTIVEZ</em> pour préparer une rafale de vent pendant une durée limitée. <em>RÉUTILISEZ</em> la compétence pour vous propulser dans la direction vers laquelle vous vous dirigez. Si vous êtes immobile, vous vous propulsez vers l'avant. Vous regagnez une charge de Vent arrière toutes les deux éliminations.|
+                C - AVERSE : Lancez <em>INSTANTANÉMENT</em> un projectile. Lorsqu'il touche une surface, il libère un nuage qui bloque la vision pendant un court instant. <em>MAINTENEZ</em> la touche de la compétence pour courber la fumée dans la direction de votre réticule.|
+                X - TEMPÊTE DE LAMES : <em>ÉQUIPEZ-vous</em> d'un ensemble de couteaux de lancer extrêmement précis. <em>TIREZ</em> pour lancer un seul couteau (se recharge en cas d'élimination). Utilisez le <em>TIR SECONDAIRE</em> pour lancer tous les couteaux restants (ne se recharge pas).">
+                        <div class="imgAgents">
+                            <img src="img/jettTete.webp" alt="jett">
+                        </div>
+                        <div class="contenuAgents">
+                            <h4>Jett</h4>
+                            <p>Ninja coréenne</p>
+                        </div>
+                    </div>
+                    <div class="listeAgents"
+                        data-competences="
+                A - BALLE COURBE : <em>ÉQUIPEZ-vous</em> d'un orbe flamboyant qui explose peu après avoir été lancé, aveuglant tous les joueurs qui le regardent. <em>TIREZ</em> pour courber la trajectoire de l'orbe vers la gauche. Utilisez le <em>TIR SECONDAIRE</em> pour courber la trajectoire de l'orbe vers la droite.|
+                E - MAINS BRÛLANTES : <em>ÉQUIPEZ-vous</em> d'une boule de feu. <em>TIREZ</em> pour lancer une boule de feu qui explose après un certain temps ou en touchant le sol, créant une zone enflammée persistante qui blesse les ennemis.|
+                C - BRASIER : <em>ÉQUIPEZ-vous</em> d'un mur de feu. <em>TIREZ</em> pour créer une ligne de feu qui se déplace vers l'avant, créant un mur de feu qui bloque la vision et blesse les joueurs qui le traversent. <em>MAINTENEZ LE TIR</em> pour courber le mur dans la direction de votre réticule.|
+                X - REVANCHE : Placez <em>INSTANTANÉMENT</em> un marqueur sur votre position. Tant que cette compétence est active, mourir vous renvoie à cette position avec tous vos PV (même chose si la compétence expire).">
+                        <div class="imgAgents">
+                            <img src="img/phoenixTete.png" alt="phoenix">
+                        </div>
+                        <div class="contenuAgents">
+                            <h4>Phoenix</h4>
+                            <p>Duelliste britanique</p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="boiteAgents">
+                    <h3>Initiateurs</h3>
+                    <div class="listeAgents"
+                        data-competences="
+                A - ÉLECTROFLÈCHE : <em>ÉQUIPEZ-vous</em> d'un arc et d'une flèche électrique. <em>TIREZ</em> pour décocher la flèche, qui explose à l'impact et blesse les joueurs proches. MAINTENEZ LE TIR pour augmenter la portée du projectile. Utilisez le TIR SECONDAIRE pour ajouter jusqu'à deux rebonds à cette flèche.|
+                E - FLÈCHE DE RECONNAISSANCE : <em>ÉQUIPEZ-vous</em> d'un arc et d'une flèche de reconnaissance. <em>TIREZ</em> pour décocher la flèche, qui s'active à l'impact et révèle la position des ennemis proches se trouvant dans sa ligne de vue. Les ennemis peuvent détruire cette flèche. <em>MAINTENEZ LE TIR</em> pour augmenter la portée du projectile. Utilisez le <em>TIR SECONDAIRE</em> pour ajouter jusqu'à deux rebonds à cette flèche.|
+                C - DRONE RAPACE : <em>ÉQUIPEZ-vous</em> d'un drone rapace. <em>TIREZ</em> pour déployer et prendre le contrôle du drone. Quand vous contrôlez le drone, <em>TIREZ</em> pour envoyer une fléchette de marquage. Cette fléchette révélera la position de tout joueur qu'elle a touché. Les ennemis peuvent détruire le drone rapace.|
+                X - FUREUR DU CHASSEUR : <em>ÉQUIPEZ-vous</em> d'un arc et de trois projectiles d'énergie à longue portée capables de traverser les murs. <em>TIREZ</em> pour décocher un projectile d'énergie en ligne droite, qui inflige des dégâts et révèle la position des ennemis touchés. Cette compétence peut être <em>RÉUTILISÉE</em> jusqu'à deux fois de plus tant que la compétence est active.">
+                        <div class="imgAgents">
+                            <img src="img/sovaTete.webp" alt="sova">
+                        </div>
+                        <div class="contenuAgents">
+                            <h4>Sova</h4>
+                            <p>Éclaireur russe</p>
+                        </div>
+                    </div>
+                    <div class="listeAgents"
+                        data-competences="
+                A - ÉCLAIREUR : ÉQUIPEZ-vous d'une breloque Tigre de Tasmanie. TIREZ pour lancer et prendre le contrôle du prédateur. Lorsque vous le contrôlez, TIREZ pour bondir en avant, ce qui provoque une explosion qui désoriente et blesse les ennemis directement touchés.|
+                E - GUIDE ÉCLATANT : ÉQUIPEZ-vous d'une breloque Faucon. TIREZ pour lancer l'oiseau devant vous. MAINTENEZ LE TIR pour guider le faucon dans la direction de votre réticule. RÉUTILISEZ la compétence pendant que le faucon est dans les airs pour le transformer en lumière qui envoie une confirmation d'impact si un ennemi était à portée et en ligne de mire.|
+                C - REVITALISATION : ÉQUIPEZ-vous d'une breloque de soin. MAINTENEZ LE TIR pour effectuer une canalisation qui soigne les alliés à portée et dans la ligne de mire. Peut être réutilisé jusqu'à épuisement de la capacité de soin. Skye ne peut pas se soigner.|
+                X - TRAQUEURS : ÉQUIPEZ-vous d'une breloque Traqueurs. TIREZ pour lancer trois traqueurs qui pourchasseront les trois ennemis les plus proches. Si un traqueur atteint sa cible, il réduit le champ de vision de celle-ci. Les ennemis peuvent détruire les traqueurs.">
+                        <div class="imgAgents">
+                            <img src="img/skyeTete.webp" alt="skye">
+                        </div>
+                        <div class="contenuAgents">
+                            <h4>Skye</h4>
+                            <p>Dompteuse australienne</p>
+                        </div>
+                    </div>
+                    <div class="listeAgents" data-competences="
+                A - MÉMOIRE/FLASH : <em>ÉQUIPEZ-vous</em> d'une grenade aveuglante. <em>TIREZ</em> pour faire un lancer tendu. Utilisez le <em>TIR SECONDAIRE</em> pour la lancer en cloche (plus faible, mais explose plus rapidement). La grenade explose après un court instant et aveugle tous ceux qui voient l'explosion. |
+                E - POINT/ZÉRO : <em>ÉQUIPEZ-vous</em> d'une lame neutralisante. <em>TIREZ</em> pour la lancer. La lame se colle à la première surface touchée. Après un délai, elle neutralise tous ceux dans le rayon de l'explosion. Les ennemis peuvent détruire cette lame. |
+                C - FRAG/MENT : <em>ÉQUIPEZ-vous</em> d'un fragment explosif. <em>TIREZ</em> pour le lancer. Le fragment se colle au sol et explose à plusieurs reprises, infligeant des dégâts quasi mortels au centre de chaque explosion. |
+                X - CMD/NULL : Entrez <em>INSTANTANÉMENT</em> en surcharge, ce qui permet à KAY/O d'émettre des vagues d'énergie radianite polarisée dans un très large rayon. Les ennemis touchés par ces vagues sont neutralisés pendant un court instant. Pendant la surcharge, KAY/O gagne l'effet Stimulant de combat et peut être restabilisé s'il est mis à terre.
+                ">
+                        <div class="imgAgents">
+                            <img src="img/kayoTete.webp" alt="kayo">
+                        </div>
+                        <div class="contenuAgents">
+                            <h4>KAYO</h4>
+                            <p>Machine de guerre</p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="boiteAgents">
+                    <h3>Sentinelles</h3>
+                    <div class="listeAgents" data-competences="
+                    A - ORBE DE LENTEUR : ÉQUIPEZ-vous d'un orbe ralentissant. TIREZ pour lancer l'orbe devant vous. Lorsqu'il touche le sol, l'orbe explose et crée un champ persistant qui ralentit les joueurs qui s'y trouvent.|
+                    E - ORBE DE SOIN : ÉQUIPEZ-vous d'un orbe de soin. TIREZ en visant un allié blessé pour lui rendre des PV sur la durée. Si vous avez subi des dégâts, utilisez le TIR SECONDAIRE pour récupérer des PV sur la durée.|
+                    C - ORBE BARRIÈRE : ÉQUIPEZ-vous d'un orbe barrière. TIRER permet de placer un mur solide. Le TIR SECONDAIRE fait pivoter le cibleur.|                    
+                    X - RÉSURRECTION : ÉQUIPEZ-vous d'une compétence de résurrection. TIREZ en visant un allié mort pour le ramener à la vie. Après une courte canalisation, votre allié est ramené à la vie avec tous ses PV.">    
+                        <div class="imgAgents">
+                            <img src="img/sageTete.png" alt="sage">
+                        </div>
+                        <div class="contenuAgents">
+                            <h4>Sage</h4>
+                            <p>Pilier de Chine</p>
+                        </div>
+                    </div>
+                    <div class="listeAgents" data-competences="
+                    A - BOT-ALARME : ÉQUIPEZ-vous d'un robot d'alarme camouflé. TIREZ pour déployer un robot qui traque les ennemis à sa portée. Quand il atteint sa cible, le robot explose, infligeant l'altération d'état Vulnérable. MAINTENEZ LA TOUCHE D'ÉQUIPEMENT pour rappeler un robot déployé.|                    
+                    E- TOURELLE : ÉQUIPEZ-vous d'une tourelle. TIREZ pour déployer une tourelle qui tire sur les ennemis dans un cône de 180 degrés. MAINTENEZ LA TOUCHE D'ÉQUIPEMENT pour rappeler la tourelle déployée.|
+                    C - ESSAIM DE NANITES : ÉQUIPEZ-vous d'une grenade à essaim de nanites. TIREZ pour lancer la grenade. À l'atterrissage, la grenade se camoufle. ACTIVEZ la grenade pour déployer un essaim de nanites.|              
+                    X - CONFINEMENT : ÉQUIPEZ-vous d'un dispositif de confinement. TIREZ pour déployer le dispositif. Après un long délai d'activation, le dispositif retient tous les ennemis pris dans sa zone d'effet. Le dispositif peut être détruit par les ennemis.">
+                        <div class="imgAgents">
+                            <img src="img/killjoyTete.png" alt="Killjoy">
+                        </div>
+                        <div class="contenuAgents">
+                            <h4>Killjoy</h4>
+                            <p>Génie d'Allemagne</p>
+                        </div>
+                    </div>
+                    <div class="listeAgents" data-competences="
+                    A - CYBERCAGE : Lancez INSTANTANÉMENT la cybercage devant Cypher. ACTIVEZ pour créer une zone qui bloque la vision et qui ralentit les ennemis qui la traversent.|                    
+                    E- CAMÉRA-ESPIONNE : ÉQUIPEZ-vous d'une caméra espionne. TIREZ pour placer la caméra espionne à l'endroit ciblé. RÉUTILISEZ cette compétence pour prendre le contrôle de la caméra. Quand vous contrôlez la caméra, TIREZ pour envoyer une fléchette de marquage. Cette fléchette révélera la position de tout joueur qu'elle a touché. La balise peut être ramassée pour être REDÉPLOYÉE.|
+                    C - FIL DE DÉTENTE : ÉQUIPEZ-vous d'un fil de détente. TIREZ pour placer un fil de détente dissimulé et destructible, créant une ligne qui va du point de placement au mur opposé. Les joueurs ennemis qui franchissent le fil de détente seront attachés, révélés et désorientés après un court instant s'ils ne détruisent pas le dispositif dans les temps. Le fil peut être ramassé pour être REDÉPLOYÉ.|              
+                    X - VOL NEURAL : Utilisez cette compétence INSTANTANÉMENT sur un cadavre ennemi pour révéler la position de tous les joueurs ennemis en vie.">
+                        <div class="imgAgents">
+                            <img src="img/cypherTete.png" alt="cypher">
+                        </div>
+                        <div class="contenuAgents">
+                            <h4>Cypher</h4>
+                            <p>Sentinelle du Maroc</p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="boiteAgents">
+                    <h3>Controlleurs</h3>
+                    <div class="listeAgents" data-competences="
+                    A - CYBERCAGE : Tirez INSTANTANÉMENT un projectile d'ombre vers l'avant, ce qui réduit brièvement la portée de la vision de tous les joueurs touchés. Ce projectile peut traverser les murs.|                    
+                    E - VOILE SOMBRE : ÉQUIPEZ-vous d'un orbe d'ombre et entrez dans un monde déphasé afin d'y lancer des orbes. APPUYEZ sur la touche de la compétence pour lancer l'orbe à l'endroit marqué, ce qui crée une sphère d'ombre durable qui bloque la vision. MAINTENEZ LE TIR tout en visant pour éloigner le marqueur. MAINTENEZ LE TIR SECONDAIRE tout en visant pour rapprocher le marqueur. APPUYEZ sur RECHARGER pour repasser en visée normale.|
+                    C - VOIE DES OMBRES : ÉQUIPEZ-vous d'une compétence de marche des ombres accompagnée d'un indicateur de portée. TIREZ pour commencer une courte canalisation avant de vous téléporter vers l'endroit marqué.|              
+                    X - DEPUIS LES OMBRES : ÉQUIPEZ-vous d'une carte tactique. TIREZ pour commencer à vous téléporter vers l'endroit sélectionné. Pendant la téléportation, vous apparaissez sous forme d'ombre. Les ennemis peuvent détruire cette ombre pour annuler votre téléportation.">
+                        <div class="imgAgents">
+                            <img src="img/omenTete.png" alt="omen">
+                        </div>
+                        <div class="contenuAgents">
+                            <h4>Omen</h4>
+                            <p>Fantôme d'un souvenir</p>
+                        </div>
+                    </div>
+                    <div class="listeAgents" data-competences="
+                    A - NUAGE DE POISON : ÉQUIPEZ-vous d'un diffuseur de gaz. TIREZ pour lancer le diffuseur, qui reste présent jusqu'à la fin de la manche. RÉUTILISEZ la compétence pour créer un nuage de fumée toxique qui consomme du carburant. Cette compétence peut être RÉUTILISÉE plus d'une fois et le diffuseur peut être ramassé pour être REDÉPLOYÉ.|                    
+                    E - ÉCRAN TOXIQUE : ÉQUIPEZ-vous d'un lance-diffuseurs de gaz. TIREZ pour déployer une longue ligne de diffuseurs de gaz. RÉUTILISEZ la compétence pour créer un mur de gaz toxique qui consomme du carburant. Cette compétence peut être RÉUTILISÉE plus d'une fois.|
+                    C - MORSURE DU SERPENT : ÉQUIPEZ-vous d'un lance-grenades chimiques. TIREZ pour lancer une grenade qui se brise en touchant le sol, créant une zone chimique persistante qui blesse les ennemis.|              
+                    X - NID DE VIPÈRES : ÉQUIPEZ-vous d'un vaporisateur chimique. TIREZ pour vaporiser un nuage chimique tout autour de Viper, créant un large nuage qui réduit la portée de la vision et les PV max des joueurs qui se trouvent dedans.">
+                        <div class="imgAgents">
+                            <img src="img/viperTete.png" alt="Viper">
+                        </div>
+                        <div class="contenuAgents">
+                            <h4>Viper</h4>
+                            <p>Chimiste américaine</p>
+                        </div>
+                    </div>
+                    <div class="listeAgents" data-competences="
+                    A - BOMBE INCENDIAIRE : ÉQUIPEZ-vous d'un lance-grenades incendiaires. TIREZ pour lancer une grenade qui explose lorsqu'elle s'arrête au sol, créant une zone enflammée persistante qui blesse les joueurs.|                    
+                    E - FRAPPE FUMIGÈNE : ÉQUIPEZ-vous d'une carte tactique. TIREZ pour définir les endroits où les nuages de fumée de Brimstone atterriront. Utilisez le TIR SECONDAIRE pour confirmer, ce qui lance des nuages de fumée durables qui bloquent la vision dans la zone sélectionnée.|
+                    C - BALISE STIMULANTE : ÉQUIPEZ-vous d'une balise stimulante. TIREZ pour lancer la balise devant Brimstone. Lorsqu'elle touche le sol, la balise crée un champ qui confère Tir rapide aux joueurs.|              
+                    X - RAYON ORBITAL : ÉQUIPEZ-vous d'une carte tactique. TIREZ pour ordonner une frappe orbitale persistante à l'endroit sélectionné, ce qui inflige d'importants dégâts sur la durée aux joueurs pris dans la zone.">
+                        <div class="imgAgents">
+                            <img src="img/brimstoneTete.png" alt="Brimstone">
+                        </div>
+                        <div class="contenuAgents">
+                            <h4>Brimstone</h4>
+                            <p>Artilleur américain</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <div id="descriptifAgent"></div>
+
+        </main>
+
+        <footer>
+            <div class="container">
+                <div class="row">
+                      <div class="col" id="rito">
+                          <img src="img/ritoGames.png" alt="" class="logo">
+                      </div>
+    
+    
+                      <div class="col" id="sources">
+                         <h3>Sources</h3>
+                         <div class="links">
+                            <a href="https://www.riotgames.com/fr">Riot Games</a>
+                            <a href="https://playvalorant.com/fr-fr/?gad_source=1&gclid=Cj0KCQjw8J6wBhDXARIsAPo7QA9kZjHuX9B8QLpxhhObUT8pFD2HcPGmVKvelctce4fOP3HcYrd9MA0aAg6fEALw_wcB&gclsrc=aw.ds">Valorant</a>
+                         </div>
+                      </div>
+    
+                      <div class="col" id="useful-links">
+                         <h3>Liens Isima</h3>
+                         <div class="links">
+                            <a href="https://perso.isima.fr/~luchanet1/">Chanet Lucas</a>
+                            <a href="https://perso.isima.fr/~machauvet10/">Chauvet Marin</a>
+                         </div>
+                      </div>
+    
+                      <div class="col" id="contacts">
+                          <h3>Contact</h3>
+                          <div class="contact-details">
+                             <i class="fa fa-location"></i>
+                             <p>Lucas.chanet@uca.etu.fr <br> Marin.chauvet@uca.etu.fr</p>
+                          </div>
+                      </div>
+                </div>
+                <p id="p_footer">
+                    Site crée par Chauvet Marin et Chanet Lucas
+                </p>
+    
+            </div>
+         </footer>
+        <script src="main.js"></script>
+        <script src="script.js"></script>
+    </body>
+
+
+</html>

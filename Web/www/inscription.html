@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valorant</title>
+    <!-- Style CSS -->
+
+    <link rel="stylesheet" href="style.css">
+    <!-- Pour la police d'écriture-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap"
+      rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="img/favicon.webp">
+
+  </head>
+
+  <body>
+    <header>
+      <!-- Logo -->
+      <img src="img/logoValo.png" alt="Logo valorant" id="logo">
+      <h1>Inscription</h1>
+    </header>
+
+    <main>
+      <!-- Barre de navigation -->
+      <nav>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="agents.html">Agents</a></li>
+          <li><a href="armes.html">Armes</a></li>
+          <li><a href="cartes.html">Cartes</a></li>
+          <li><a href="inscription.html">Inscription</a></li>
+          <li><a href="communaute.html">Communauté</a></li>
+          <li>
+            <div class="imgButton">
+              <a id="boutonDeco" href="deconnexion.html">
+                <img src="img/deco.png" alt="deco">
+              </a>
+            </div>
+
+          </li>
+        </ul>
+      </nav>
+      
+      <noscript>
+        <p>Veuillez activer JavaScript pour utiliser ce formulaire.</p>
+      </noscript>
+
+      <div id="inscription">
+        <form action="htbin/register.py" method="post" id="registrationForm">
+          <h1>Inscription</h1>
+          <p class="paragrapheEmail">Remplissez ce formulaire pour vous inscrire.</p>
+          <div class="inputs">
+            <input type="text" id="lastname" name="lastname" placeholder="Nom"><br>
+            <input type="text" id="firstname" name="firstname" placeholder="Prénom"><br>
+            <input type="text" id="birthdate" name="birthdate" placeholder="Date de naissance"><br>
+            <input type="text" id="username" name="username" placeholder="Nom d'utilisateur"><br>
+            <input type="password" id="userpwd" name="userpwd" placeholder="Mot de passe"><br>
+            <input type="text" id="useremail" name="useremail" placeholder="Adresse email"><br>
+          </div>
+
+          <div class="centrer">
+
+            <p id="birthdateError" class="error"></p>
+            <p id="lastnameError" class="error"></p>
+            <p id="firstnameError" class="error"></p>
+            <p id="usernameError" class="error"></p>
+            <p id="useremailError" class="error"></p>
+            <p id="userpwdError" class="error"></p>
+
+          </div>
+
+          <p class="pasDeCompte">Déjà un compte ? Connectez-vous <a href="connexion.html">ici</a>.</p>
+
+          <div class="centrer">
+            <button type="submit" id="submitButton">S'inscrire</button>
+          </div>
+        </form>
+
+      </div>
+
+
+
+    </main>
+
+    <footer>
+      <div class="container">
+        <div class="row">
+          <div class="col" id="rito">
+            <img src="img/ritoGames.png" alt="" class="logo">
+          </div>
+
+
+          <div class="col" id="sources">
+            <h3>Sources</h3>
+            <div class="links">
+              <a href="https://www.riotgames.com/fr">Riot Games</a>
+              <a
+                href="https://playvalorant.com/fr-fr/?gad_source=1&gclid=Cj0KCQjw8J6wBhDXARIsAPo7QA9kZjHuX9B8QLpxhhObUT8pFD2HcPGmVKvelctce4fOP3HcYrd9MA0aAg6fEALw_wcB&gclsrc=aw.ds">Valorant</a>
+            </div>
+          </div>
+
+          <div class="col" id="useful-links">
+            <h3>Liens Isima</h3>
+            <div class="links">
+              <a href="https://perso.isima.fr/~luchanet1/">Chanet Lucas</a>
+              <a href="https://perso.isima.fr/~machauvet10/">Chauvet Marin</a>
+            </div>
+          </div>
+
+          <div class="col" id="contacts">
+            <h3>Contact</h3>
+            <div class="contact-details">
+              <i class="fa fa-location"></i>
+              <p>Lucas.chanet@uca.etu.fr <br> Marin.chauvet@uca.etu.fr</p>
+            </div>
+          </div>
+        </div>
+        <p id="p_footer">
+          Site crée par Chauvet Marin et Chanet Lucas
+        </p>
+
+      </div>
+    </footer>
+    <script src="dejaco.js"></script>
+    <script src="main.js"></script>
+    <script src="formulaire.js"></script>
+  </body>
+</html>
